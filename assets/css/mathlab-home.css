@@ -1,5 +1,6 @@
 /* MathLab catalog page styles. Palette is provided by mathlab-theme.css. */
 :root {
+  scrollbar-gutter: stable;
   --ml-bg: var(--bg);
   --ml-surface: var(--surf);
   --ml-ink: var(--ink);
@@ -8,6 +9,9 @@
   --ml-accent: var(--acc);
   --ml-accent-soft: var(--tag-bg);
   --ml-shadow: 0 14px 40px rgba(18, 40, 58, 0.07);
+}
+@supports not (scrollbar-gutter: stable) {
+  :root { overflow-y: scroll; }
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --ml-shadow: 0 14px 40px rgba(0, 0, 0, 0.18); }
