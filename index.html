@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f5f7">
+  <meta name="description" content="MathLab — единая платформа учебных тренажёров по математике.">
+  <title>MathLab — математические тренажёры</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <script src="assets/js/mathlab-theme.js"></script>
+<link rel="stylesheet" href="assets/css/mathlab-theme.css">
+<link rel="stylesheet" href="assets/css/mathlab-components.css">
+<link rel="stylesheet" href="assets/css/mathlab-home.css">
+</head>
+<body class="mathlab-page">
+  <div class="ml-container">
+    <header class="ml-topbar">
+      <a class="ml-brand" href="index.html" aria-label="MathLab — главная страница">
+        <span class="ml-brand-mark" aria-hidden="true">M</span>
+        <span>
+          <span class="ml-brand-name">MathLab</span>
+        </span>
+      </a>
+      <span class="ml-top-note">Теория · практика</span>
+      <button id="theme-home" class="theme ml-theme-toggle" data-mathlab-theme-toggle type="button" aria-label="Включить тёмную тему" aria-pressed="false">🌙</button>
+    </header>
+
+    <main>
+      <section class="ml-hero" aria-labelledby="page-title">
+        <h1 id="page-title">Выбери нужный курс</h1>
+      </section>
+
+      <section aria-labelledby="available-heading">
+        <div class="ml-section-heading">
+          <h2 id="available-heading">Тренажёры</h2>
+          <span>5 курсов уже доступны</span>
+        </div>
+
+        <div class="ml-grid">
+          <a class="ml-card" href="trainers/algebra/index.html">
+            <span class="ml-card-icon ml-card-icon-math" aria-label="Множество действительных чисел">ℝ</span>
+            <h3>Высшая алгебра</h3>
+            <p>Комплексные числа, матрицы, определители, линейные пространства и другие темы курса.</p>
+            <span class="ml-card-bottom">
+              <span class="ml-status ml-status-ready">Доступен</span>
+              <span class="ml-card-arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <a class="ml-card" href="trainers/integration/index.html">
+            <span class="ml-card-icon" aria-hidden="true">∫</span>
+            <h3>Интегрирование</h3>
+            <p>Теория интегралов, методы вычисления, справочные формулы и практические задачи.</p>
+            <span class="ml-card-bottom">
+              <span class="ml-status ml-status-ready">Доступен</span>
+              <span class="ml-card-arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <a class="ml-card" href="trainers/limits/index.html">
+            <span class="ml-card-icon" aria-hidden="true">lim</span>
+            <h3>Пределы</h3>
+            <p>Пределы последовательностей и функций, замечательные пределы, асимптотика и непрерывность.</p>
+            <span class="ml-card-bottom">
+              <span class="ml-status ml-status-ready">Доступен</span>
+              <span class="ml-card-arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <a class="ml-card" href="trainers/derivatives/index.html">
+            <span class="ml-card-icon ml-card-icon-math" aria-label="Производная функции">f′</span>
+            <h3>Дифференцирование</h3>
+            <p>Производные, дифференциалы, теоремы, формулы Тейлора и практические задачи.</p>
+            <span class="ml-card-bottom">
+              <span class="ml-status ml-status-ready">Доступен</span>
+              <span class="ml-card-arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+
+          <a class="ml-card" href="trainers/series/index.html">
+            <span class="ml-card-icon ml-card-icon-math" aria-label="Знак суммы">Σ</span>
+            <h3>Ряды</h3>
+            <p>Числовые ряды, признаки сходимости, перестановки и произведение рядов. Теория и практика по восьми экзаменационным пунктам.</p>
+            <span class="ml-card-bottom">
+              <span class="ml-status ml-status-ready">Доступен</span>
+              <span class="ml-card-arrow" aria-hidden="true">↗</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section style="margin-top:34px" aria-labelledby="planned-heading">
+        <div class="ml-section-heading">
+          <h2 id="planned-heading">В планах</h2>
+          <span>Будущие разделы</span>
+        </div>
+        <div class="ml-grid">
+          <article class="ml-card ml-card-planned">
+            <span class="ml-card-icon" aria-hidden="true">sin</span>
+            <h3>Тригонометрия</h3>
+            <p>Формулы, тождества и преобразования.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <section class="ml-author-section" aria-label="Информация о MathLab">
+      <button id="authors-button" class="ml-author-button" type="button" aria-haspopup="dialog" aria-controls="authors-dialog">
+        <span aria-hidden="true">✦</span>
+        <span>От авторов</span>
+      </button>
+      <button id="update-button" class="ml-author-button ml-update-button" type="button" aria-haspopup="dialog" aria-controls="update-dialog">
+        <span aria-hidden="true">✧</span>
+        <span>Что нового?</span>
+      </button>
+    </section>
+
+    <footer class="ml-footer">
+      <span>MathLab · версия 1.4.1</span>
+    </footer>
+  </div>
+
+  <dialog id="authors-dialog" class="ml-authors-dialog" aria-labelledby="authors-dialog-title">
+    <div class="ml-authors-card">
+      <div class="ml-authors-mark" aria-hidden="true">M</div>
+      <p id="authors-dialog-title" class="ml-authors-title">Спасибо, что пользуетесь тренажерами!</p>
+      <p class="ml-authors-contact">Предложения по улучшению: <a href="mailto:violenceful@gmail.com">violenceful@gmail.com</a></p>
+      <button id="authors-dialog-close" class="ml-authors-close" type="button">Закрыть</button>
+    </div>
+  </dialog>
+
+  <dialog id="update-dialog" class="ml-authors-dialog ml-update-dialog" aria-labelledby="update-dialog-title" aria-describedby="update-dialog-description">
+    <div class="ml-authors-card ml-update-card">
+      <div class="ml-authors-mark" aria-hidden="true">✧</div>
+      <p id="update-dialog-title" class="ml-authors-title ml-update-title">Что нового в MathLab?</p>
+      <p id="update-dialog-description" class="ml-authors-contact ml-update-description">Изменения по сравнению с предыдущей публикационной версией v1.4.0.</p>
+      <ul class="ml-update-list">
+        <li>В курсе «Ряды» уточнены формулировки тестовых вопросов, улучшены варианты ответов и пояснения.</li>
+        <li>Добавлено 13 тестовых вопросов. Расширен справочник признаков и свойств рядов.</li>
+        <li>Добавлено 8 практических задач с подсказками и решениями. Тест и практика полнее покрывают восемь экзаменационных пунктов.</li>
+      </ul>
+      <button id="update-dialog-close" class="ml-authors-close ml-update-close" type="button">Закрыть</button>
+    </div>
+  </dialog>
+
+  <script>
+  (function(){
+    'use strict';
+    function bindDialog(openId, dialogId, closeId) {
+      var openButton = document.getElementById(openId);
+      var dialog = document.getElementById(dialogId);
+      var closeButton = document.getElementById(closeId);
+      if (!openButton || !dialog || !closeButton) return;
+      openButton.addEventListener('click', function(){
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+        else dialog.setAttribute('open', '');
+      });
+      closeButton.addEventListener('click', function(){
+        if (typeof dialog.close === 'function') dialog.close();
+        else dialog.removeAttribute('open');
+      });
+      dialog.addEventListener('click', function(event){
+        if (event.target === dialog) {
+          if (typeof dialog.close === 'function') dialog.close();
+          else dialog.removeAttribute('open');
+        }
+      });
+    }
+    bindDialog('authors-button', 'authors-dialog', 'authors-dialog-close');
+    bindDialog('update-button', 'update-dialog', 'update-dialog-close');
+  })();
+  </script>
+</body>
+</html>

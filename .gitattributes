@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Keep every auto-detected text file as LF in both the repository and working tree.
+# Explicit eol=lf overrides core.autocrlf for text files matched by this rule.
+* text=auto eol=lf
+
+# Native Windows command scripts use CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
