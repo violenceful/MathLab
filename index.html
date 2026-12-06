@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/css/mathlab-theme.css">
 <link rel="stylesheet" href="assets/css/mathlab-components.css">
 <link rel="stylesheet" href="assets/css/mathlab-home.css">
+  <script defer src="assets/js/mathlab-subjects.js"></script>
 </head>
 <body class="mathlab-page">
   <div class="ml-container">
@@ -29,6 +30,16 @@
       <section class="ml-hero" aria-labelledby="page-title">
         <h1 id="page-title">Выбери нужный курс</h1>
       </section>
+
+      <a class="ml-card ml-subjects-link" href="other-subjects.html">
+        <span class="ml-card-icon" aria-hidden="true">📖</span>
+        <div class="ml-subjects-copy">
+          <h2>Другие предметы</h2>
+          <p>Тренажёры по другим дисциплинам</p>
+        </div>
+        <span class="ml-status ml-status-ready" id="subjects-count" hidden></span>
+        <span class="ml-card-arrow" aria-hidden="true">→</span>
+      </a>
 
       <section aria-labelledby="available-heading">
         <div class="ml-section-heading">
@@ -116,7 +127,7 @@
     </section>
 
     <footer class="ml-footer">
-      <span>MathLab · версия 1.4.1</span>
+      <span>MathLab · версия 1.5.0</span>
     </footer>
   </div>
 
@@ -133,11 +144,11 @@
     <div class="ml-authors-card ml-update-card">
       <div class="ml-authors-mark" aria-hidden="true">✧</div>
       <p id="update-dialog-title" class="ml-authors-title ml-update-title">Что нового в MathLab?</p>
-      <p id="update-dialog-description" class="ml-authors-contact ml-update-description">Изменения по сравнению с предыдущей публикационной версией v1.4.0.</p>
+      <p id="update-dialog-description" class="ml-authors-contact ml-update-description">Изменения по сравнению с предыдущей публикационной версией v1.4.1.</p>
       <ul class="ml-update-list">
-        <li>В курсе «Ряды» уточнены формулировки тестовых вопросов, улучшены варианты ответов и пояснения.</li>
-        <li>Добавлено 13 тестовых вопросов. Расширен справочник признаков и свойств рядов.</li>
-        <li>Добавлено 8 практических задач с подсказками и решениями. Тест и практика полнее покрывают восемь экзаменационных пунктов.</li>
+        <li>На главной появился каталог «Другие предметы». Из него можно открыть тренажёр «Введение в естествознание»: 28 вопросов и 280 тестовых заданий.</li>
+        <li>В каталоге отмечена «Физическая химия» со статусом «В разработке».</li>
+        <li>На главной обновлён порядок математических курсов и сокращено описание «Рядов». В четырёх курсах обновлены подписи внизу страниц.</li>
       </ul>
       <button id="update-dialog-close" class="ml-authors-close ml-update-close" type="button">Закрыть</button>
     </div>
